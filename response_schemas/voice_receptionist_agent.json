@@ -1,0 +1,19 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "69a1d61395336657ed197756",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "69a1d5faf572c99c0ffbe29b",
+  "schema": {
+    "caller_name": "string",
+    "caller_email": "string",
+    "caller_company": "string",
+    "purpose": "string",
+    "department_routed": "string",
+    "summary": "string",
+    "follow_up_required": "boolean",
+    "transcript": "string"
+  }
+}

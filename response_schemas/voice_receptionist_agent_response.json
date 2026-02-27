@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "69a1d61395336657ed197756",
+  "description": "Handles inbound voice calls for Lyzr.ai. Greets callers, answers product/service questions using knowledge base, captures caller information (name, email, purpose of call), and routes inquiries to the correct department (sales, support, partnerships). Maintains a professional, friendly receptionist tone throughout the conversation.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

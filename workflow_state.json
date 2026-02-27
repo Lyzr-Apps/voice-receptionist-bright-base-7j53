@@ -1,0 +1,11 @@
+{
+  "agents": [
+    {
+      "name": "Voice Receptionist Agent",
+      "agent_id": "69a1d61395336657ed197756",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "69a1d5faf572c99c0ffbe29b"
+    }
+  ]
+}
